@@ -2,6 +2,14 @@
 
 All notable changes to Home Financials are documented here.
 
+## v1.3.3 - 2026-11-28
+
+### Added
+- **Optional open lots for Reserve-pool Taxable accounts**: Browser Companion now syncs available open Lots for Reserve-pool Taxable accounts (Fidelity, Schwab, and Vanguard) and skips gracefully when the broker reports lots unavailable, while keeping missing-lot warnings suppressed for Reserve pools.
+
+### Fixed
+- **Derived unit price when quote is missing**: Fidelity CSV uploads and Fidelity/Schwab Browser Companion Positions syncs now derive a per-unit price from current value and quantity when a holding omits its last-price quote, keeping holdings without live quote coverage (such as Treasury bills) accurately priced.
+
 ## v1.3.2 - 2026-11-28
 
 ### Added
