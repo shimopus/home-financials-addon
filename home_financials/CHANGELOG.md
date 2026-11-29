@@ -2,6 +2,21 @@
 
 All notable changes to Home Financials are documented here.
 
+## v1.3.4 - 2026-11-29
+
+### Added
+- **Prices for funds you don't hold yet**: the daily and intraday price updates also fetch every Primary and Replacement fund in your strategy, so plans and replacement buys that open a new position show its price and approximate shares. A missing price for one of these funds never marks anything Stale or shows an error.
+- **RSU vests count as purchases for Wash sales**: Schwab "Journaled Shares" deliveries (vests journaled in from the equity-award account) are now imported as purchases on the journal date and linked to the vest's Lot. A loss sale within 30 days of a vest is flagged as a Wash sale, and a vest blocks its Identical group for 30 days. Re-import your Schwab Brokerage transaction history (Jan 1 of last year through today) once after updating so past vests are picked up.
+
+### Changed
+- **Money display**: tables and lists of rows show exact amounts with cents; headlines and cards show whole dollars. Per-share prices always show cents, and Treasury bills are priced per $100 of face value.
+- **Price labels** say where each price comes from: the close of a day, an intraday quote time, or a Positions file's date. Copy order copies the exact amount.
+
+### Fixed
+- **Household timezone**: the add-on now receives Home Assistant's environment, so it uses your Home Assistant timezone instead of UTC. The daily job runs at 9:00 local time and "today" no longer jumps a day ahead in the evening.
+- **Local date everywhere**: Investment planning, Taxes (default tax year) and broker history reach-back use the Household's local date.
+- **"Closing prices of" date**: Holdings and Account holdings take this date from public closing prices only, so a weekend Positions file no longer shows a Saturday. Accounts priced only from Positions files show each holding's own date instead.
+
 ## v1.3.3 - 2026-11-28
 
 ### Added
