@@ -2,6 +2,18 @@
 
 All notable changes to Home Financials are documented here.
 
+## v1.3.5 - 2026-11-29
+
+### Added
+- **Re-read history from the Account page**: request a Transaction history re-read from any past date (defaulting to Jan 1 of the prior year) in the **Last uploads** section, with a pending badge on the Account page and in the Browser Companion popup's pull plan until a covering sync or manual upload lands.
+- **Automatic Schwab history re-read on update**: updating schedules a one-time Schwab Transaction history re-read from Jan 1 of the prior year (unless a manual Schwab Transaction history upload landed after v1.3.4) so past RSU vest deliveries are picked up on your next Browser Companion sync.
+
+### Changed
+- **Schwab online history limit**: Browser Companion clamps Schwab Transaction history pulls to 4 years with a notice when an older start date is requested.
+
+### Fixed
+- **Batched and older Schwab Journaled Shares deliveries**: deliveries now link to unclaimed vest Lots of any prior age (including batched transfers combining multiple vests) and use each matched Lot's vest date rather than the journal date for the 30-day Wash sale and blocking windows. Updating automatically recomputes stored Wash sales to clear any earlier false positives.
+
 ## v1.3.4 - 2026-11-29
 
 ### Added
