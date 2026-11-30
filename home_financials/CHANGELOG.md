@@ -2,6 +2,11 @@
 
 All notable changes to Home Financials are documented here.
 
+## v1.3.6 - 2026-11-29
+
+### Added
+- **Recent loss sales on the Wash sale calendar**: Today's calendar now marks each sale at a loss in the last 30 days on its sale date (with its shares), and a taxable sale whose Realized gain/loss file isn't uploaded yet as "realized file pending". Each fund or Identical group sold at a loss gets a "no buys until" bar through 30 days after its latest sale, so funds you harvested stay visible as blocked after the trades are imported, matching what investment planning already skips.
+
 ## v1.3.5 - 2026-11-29
 
 ### Added
