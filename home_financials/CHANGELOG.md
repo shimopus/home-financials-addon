@@ -2,6 +2,19 @@
 
 All notable changes to Home Financials are documented here.
 
+## v1.3.7 - 2026-11-30
+
+### Added
+- **Richer backend activity logs**: App startup counts, Browser Companion pull-plan and sync summaries, Tiingo fund-name lookups, Account and Strategy updates, and failing HTTP responses (`4xx`/`5xx`) now log timestamped entries so you can follow backend activity in the Home Assistant app log.
+
+### Changed
+- **Evenly spaced price checks**: The morning price update now runs at `08:30` in your Household timezone and intraday checks run at `13:45` and `15:45 America/New_York` on open NYSE days (`08:30`, `10:45`, and `12:45` Pacific), keeping runs roughly two hours apart while capturing near-close quotes before the market bell.
+- **Intraday EOD reuse**: Intraday runs now skip repeating per-ticker daily close requests when closing prices for that trading day have already been fetched cleanly earlier, calling only the batch intraday quote endpoint.
+- **Quieter, timestamped server logs**: Routine HTTP `200`/`304` access logs are suppressed (`WARNING` and above only), and web server warning/error/startup logs now use the same `YYYY-MM-DD HH:MM:SS` timestamp format as the rest of the app.
+
+### Fixed
+- **Tiingo rate-limit (`HTTP 429`) handling**: A rate-limit response from Tiingo now stops the current fetch immediately instead of issuing further ticker or intraday requests, and logs redacted rate-limit details and headers to help diagnose quota limits without exposing credentials.
+
 ## v1.3.6 - 2026-11-29
 
 ### Added
