@@ -2,6 +2,11 @@
 
 All notable changes to Home Financials are documented here.
 
+## v1.3.8 - 2026-12-05
+
+### Added
+- **Fund names on phones and touch screens**: Tapping a ticker symbol on a touch device now shows its fund name right away; tap elsewhere, scroll, or tap another ticker to close it. Rows you tap to expand or open still work as before, and on phone-sized screens the fund name now appears inside expanded Holdings, Below cost, Taxes Sales, and Wash sale calendar details, and under each fund in the Taxes Breakdown.
+
 ## v1.3.7 - 2026-11-30
 
 ### Added
