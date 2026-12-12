@@ -2,6 +2,19 @@
 
 All notable changes to Home Financials are documented here.
 
+## v1.3.9 - 2026-12-12
+
+### Added
+- **Confirm sold on Holdings**: When your latest Positions file shows 0 shares of a fund but its Lots still add up to more than 0, the holding now shows one red "Sold out?" warning instead of Stale Lot file and Stale position warnings, and the advice no longer asks you to upload a Lot file. Open its row on Holdings to **Confirm sold**. It stays Stale until you do, is never a Harvest candidate, and no longer appears in Today's "Re-upload first" list.
+- **File freshness on Holdings**: With one Account selected, Holdings' Files tile shows the latest upload date and its source (for example "Dec 12 · Companion"), or "No files yet". It turns red when the files need a look and links to the Account page. If the only problem is a holding that looks sold, it says so ("VTI looks sold: confirm it below") and opens that holding.
+
+### Changed
+- **The Account page is now the Account's files page**: From the top, it shows the Account's facts with a Cash tile linking to Holdings, a compact Upload button (you can also drop files anywhere on the page), Last uploads for every file kind your broker offers (upload time, file date and source, or "Not uploaded yet"), Re-read history, and How to export from your broker, which is collapsed once the Account has uploads. Holdings and Confirm sold now live on Holdings. Old links to a fund on the Account page open that fund on Holdings.
+- **Browser Companion Needs attention links**: A fund that looks sold opens Holdings with that fund open, where you can Confirm sold. File problems, including failed files, open the Account page. Reload the Browser Companion extension to pick up its new links.
+
+### Fixed
+- **Missing sales off by a cent**: Taxes no longer flags a fully reported sale as a Missing sale when the Realized file's Proceeds, rounded to the cent separately for each Closed Lot, add up to a cent or so less than the Transaction history. A Closed Lot that's actually missing is still flagged.
+
 ## v1.3.8 - 2026-12-05
 
 ### Added
